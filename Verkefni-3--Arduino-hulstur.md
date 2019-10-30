@@ -10,4 +10,6 @@
 * Ég notaði tinkercad til að búa til hulstrið svo var notað kassa og sívaling til að skera kassan upp 
 * [Tengil fyrir tinkercad](https://www.tinkercad.com/things/2xiUW6EkWS3-stunning-bombul/edit)
 * tengill til að [niðurhala](https://github.com/agustbirgir/verk1/blob/master/Stunning%20Bombul%20(1).stl)
-* 
+* lokaafurðin
+
+![myndin](https://github.com/agustbirgir/verk1/blob/master/3D%20design%20Stunning%20Bombul%20_%20Tinkercad%20-%20Google%20Chrome%2030-Oct-19%206_38_30%20PM%20(2).png)
