@@ -1,4 +1,4 @@
-Verkefni 3 
+# Verkefni 3 
 >
-* ###   tinkercad arduino hulstur[](arduino)
+* ## [tinkercad arduino hulstur](arduino)
 
