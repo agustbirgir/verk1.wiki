@@ -1,0 +1,2 @@
+# serial monitor
+### 1. 9600 BAUD þýðir refrsh rate þannig ef maður setur 100 í serial.begin þá yrði það lengur að að byrja að sýna t-flu en ef þú breytir serial.begin í 10000 þá það taka stytra að sýna töfluna
