@@ -1,0 +1,1 @@
+* 1. Analogwrite athugar stöðu pinna A0 (sem verður heil tala frá 0-1023), og geymir það gildi í breytunni.
